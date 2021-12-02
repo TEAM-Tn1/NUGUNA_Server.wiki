@@ -1,0 +1,1 @@
+Socket에서 발생한 Exception이 Handling될 때 발생한 Exception에 대해서만 적용을 해서 Cause에 들어가 있는 Exception은 Handling되지 않아서 분기문을 통해 Cause에 대한 Handling도 함으로써 해결했습니다.
